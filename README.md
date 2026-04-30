@@ -10,6 +10,8 @@ This Privacy Policy explains how we collect, use, store, and protect your inform
 
 Meetoor is developed and operated by **Cyparta**.
 
+This Privacy Policy is accessible within the Meetoor mobile application and via a publicly available URL.
+
 If you have any questions, you can contact us at:  
 **Email:** support@cyparta.com
 
@@ -49,13 +51,20 @@ Used to upload, share, and store images and files within the app.
 
 We use your data to:
 - Provide and operate Meetoor features  
-- Enable content sharing (including images and media)  
+- Enable content sharing, including uploading and displaying images and media  
 - Improve app performance and user experience  
 - Maintain security and prevent misuse  
 
 ---
-- Data is processed using secure infrastructure.
-- We take reasonable measures to protect your data.
+
+## 5. Data Storage and Processing  
+
+- Images and media uploaded by users are stored and delivered via:
+  https://cdn.meetoor.com
+
+- This means user-uploaded images are transmitted to and stored on external cloud infrastructure used by Meetoor.
+
+- Data is processed using secure systems and standard security practices.
 
 ---
 
@@ -64,8 +73,8 @@ We use your data to:
 We do **not sell your personal data**.
 
 We may share data with:
-- Cloud storage providers (for hosting images and files)  
-- Service providers necessary to operate the app  
+- Cloud storage and CDN providers (for storing and delivering user-uploaded images and media)  
+- Service providers necessary to operate the application  
 - Legal authorities if required by law  
 
 ---
@@ -77,9 +86,13 @@ Meetoor may use third-party services such as Google Ads.
 These services may use:
 - Cookies  
 - Web beacons  
-- Similar tracking technologies  
+- Tracking technologies  
 
-They may collect your IP address and usage data automatically.  
+They may automatically collect:
+- IP address  
+- Device information  
+- Usage data  
+
 Meetoor does not control these third-party technologies.
 
 ---
@@ -90,31 +103,32 @@ Meetoor uses log files that may include:
 - IP address  
 - Device information  
 - Date and time of access  
-- Usage behavior  
+- App usage behavior  
 
-This information is used for analytics and service improvement.
+This data is used for analytics, monitoring, and improving the service.
 
 ---
 
 ## 9. Account Management  
 
 - Users can create an account using their email  
-- Users can request deletion of their account and data at any time by contacting:  
-**support@cyparta.com**
+- Users can request deletion of their account and associated data at any time by contacting:  
+  support@cyparta.com  
 
 ---
 
 ## 10. Data Retention  
 
-We retain data only as long as necessary to:
+We retain user data only for as long as necessary to:
 - Provide the service  
 - Comply with legal obligations  
+- Resolve disputes  
 
 ---
 
 ## 11. Children’s Privacy  
 
-Meetoor does not knowingly collect personal data from children under 13.  
+Meetoor does not knowingly collect personal data from children under the age of 13.  
 If such data is identified, it will be deleted promptly.
 
 ---
@@ -122,7 +136,7 @@ If such data is identified, it will be deleted promptly.
 ## 12. Third-Party Privacy Policies  
 
 This Privacy Policy does not apply to third-party services or advertisers.  
-We recommend reviewing their policies separately.
+Users should review the privacy policies of those third parties separately.
 
 ---
 
@@ -135,7 +149,4 @@ By using Meetoor, you agree to this Privacy Policy.
 ## 14. Updates to This Policy  
 
 We may update this Privacy Policy from time to time.  
-Any changes will be posted on this page.
-## 5. Data Storage and Processing  
-
-- Images and media uploaded by users are stored on:
+Any changes will be posted on this page and will take effect immediately upon publication.
