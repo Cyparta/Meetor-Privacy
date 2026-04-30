@@ -111,10 +111,14 @@ This data is used for analytics, monitoring, and improving the service.
 
 ## 9. Account Management  
 
-- Users can create an account using their email  
-- Users can request deletion of their account and associated data at any time by contacting:  
-  support@cyparta.com  
+- Users can create an account using their email.  
 
+- Users can delete their account directly from within the application using the account deletion feature.  
+
+- Upon requesting account deletion, user data is scheduled for deletion and will be permanently removed within 40 days.  
+
+- Users may also request deletion or support by contacting:  
+  support@cyparta.com
 ---
 
 ## 10. Data Retention  
