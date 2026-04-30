@@ -40,14 +40,6 @@ Create and manage your account and send notifications
 Improve, personalize, and analyze the performance of the Service
 Ensure security, detect fraud, and prevent abuse
 
-3. How We Share Your Data
-We may share your data in the following cases:
-
-With other users: When you send messages or share media publicly or privately, according to your privacy settings.
-With Service Providers: We use trusted third-party services such as Firebase (for authentication, analytics, Crashlytics, messaging, etc.) and our CDN (cdn.meetoor.com) for media storage. These providers process data only on our behalf.
-Legal requirements: When required by law, court order, or to protect the rights of users or the service.
-
-We do not sell your personal data to third parties for advertising or marketing purposes.
 4. Account & Data Deletion
 You can delete your Meetoor account and all associated data in two ways:
 
