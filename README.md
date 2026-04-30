@@ -11,8 +11,7 @@ Phone number
 Profile picture
 
 1.2 Photos, Videos & Media
-Photos, videos, stories, and other media that you upload, post, or send in chats.
-Important: All images, videos, and media files you upload are stored and processed on our content delivery network: https://cdn.meetoor.com.
+Images, videos, stories and other media you upload are stored and processed on our secure content delivery network (CDN) to enable sharing and viewing within the app.
 1.3 Usage & Device Data (collected automatically)
 
 Device type and model
